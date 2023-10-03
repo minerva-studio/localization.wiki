@@ -1,0 +1,35 @@
+ILocalizable is the common interface for all objects that can print localized messages.
+
+All methods of the interface have been predefined.
+
+```
+
+        /// <summary>
+        /// Get the base localization key of the object, default as full name of the type
+        /// </summary>
+        string BaseKey { get; }
+
+        /// <summary>
+        /// Get the key represent for this localizable object
+        /// <br></br>
+        /// Override to get keys from the object
+        /// </summary>
+        /// <param name="param"></param>
+        /// <returns></returns>
+        string GetLocalizationKey(params string[] param);
+
+        /// <summary>
+        /// Get the raw content, override this for creating custom format of localized content
+        /// </summary>
+        /// <param name="param"></param>
+        /// <returns></returns>
+        string GetRawContent(params string[] param);
+        
+
+        /// <summary>
+        /// Get escape value from the object
+        /// </summary>
+        /// <param name="escapeKey"></param>
+        /// <returns></returns>
+        string GetEscapeValue(string escapeKey, params string[] param);
+```
