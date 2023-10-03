@@ -1,0 +1,1 @@
+L10n Contents are wrappers class that contains all the localization entries of given key/object
