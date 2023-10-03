@@ -1,5 +1,7 @@
 This section holds the reference to the classes
 
+# Class
+
 # Interfaces
 
 ## ILocalizable 
