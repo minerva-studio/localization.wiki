@@ -14,3 +14,9 @@ Files contains entries (key to translated value) and possible subfiles
 
 
 # Text Localizer
+
+Text Localizer is the simple component that allows you to show translated message in a Text Component (Both Old UGUI and TextMeshPro)
+
+You need to add the component on the same game object with the Text Component and assign a key.
+
+
