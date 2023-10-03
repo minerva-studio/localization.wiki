@@ -1,1 +1,0 @@
-A localizer translates given key to a translated value.
