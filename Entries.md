@@ -19,3 +19,14 @@ Consider the First class of all keys are defined as "Game":
 "Game.Item.Coin.name" // seperated to Game->Item->Coin->name
 "Other.Item.Coin.name" // Will not be recognized when building Trie for the translation keys
 ```
+
+
+# Value
+
+## Escapes
+
+### Color Pattern
+
+### Content Reference
+
+### Dynamic Value
