@@ -2,8 +2,7 @@ ILocalizable is the common interface for all objects that can print localized me
 
 All methods of the interface have been predefined.
 
-```
-
+```C#
         /// <summary>
         /// Get the base localization key of the object, default as full name of the type
         /// </summary>
