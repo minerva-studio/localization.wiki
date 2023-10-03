@@ -6,9 +6,9 @@ This section holds the reference to the classes
 
 L10n is the main class that translate keys to current language.
 
-`Load()`: Load the localization data and/or given region.
-`Reload()`: Reload current language. Useful when L10n data changed in editor.
-`Tr()`: Direct translate given key to current language.
+- `Load()`: Load the localization data and/or given region.
+- `Reload()`: Reload current language. Useful when L10n data changed in editor.
+- `Tr()`: Direct translate given key to current language.
 
 # Interfaces
 
