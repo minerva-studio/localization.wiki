@@ -42,3 +42,14 @@ All methods of the interface have been predefined.
 ## ILocalizer
 
 A localizer translates given key to a translated value.
+
+```C#
+        /// <summary>
+        /// Get localized content with extra parameters
+        /// </summary>
+        /// <param name="param">extra parameters</param>
+        /// <returns>localized content</returns>
+        string Tr(params string[] param);
+
+```
+
