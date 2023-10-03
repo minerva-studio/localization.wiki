@@ -1,6 +1,6 @@
 This section holds the reference to the classes
 
-
+# Interfaces
 
 ## ILocalizable 
 
@@ -38,3 +38,7 @@ All methods of the interface have been predefined.
         /// <returns></returns>
         string GetEscapeValue(string escapeKey, params string[] param);
 ```
+
+## ILocalizer
+
+A localizer translates given key to a translated value.
