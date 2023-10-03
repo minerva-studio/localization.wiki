@@ -10,3 +10,7 @@ Files contains entries (key to translated value) and possible subfiles
 
 
 # Localization Editor Window
+
+
+
+# Text Localizer
