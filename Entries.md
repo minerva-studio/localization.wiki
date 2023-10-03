@@ -13,6 +13,7 @@ Examples:
 - All First class should have the same name
 
 Examples:
+
 Consider the First class of all keys are defined as "Game":
 ```C#
 "Game.Item.Coin.name" // seperated to Game->Item->Coin->name
