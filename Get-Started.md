@@ -7,3 +7,6 @@ Data manager of the entire localization system. It will hold all translation fil
 
 ## LanguageFile
 Files contains entries (key to translated value) and possible subfiles
+
+
+# Localization Editor Window
