@@ -29,8 +29,20 @@ Consider the First class of all keys are defined as "Game":
 # Value
 
 ## Escapes
+Raw Content of a translated message can use some escape sequence to change the value in some way
 
 ### Color Pattern
+
+The color pattern allows you to customize the color of the text.
+
+In order to show the color of the text, the text must be displayed in text component (UGUI or TMP) and enable `Rich Text`
+
+### `§C §`
+
+The text between two § will be display in color of C
+
+
+
 
 ### Content Reference
 
