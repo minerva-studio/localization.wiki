@@ -1,0 +1,1 @@
+L10n Contexts are wrappers class that contains the context of the localization; thus you can access all the localization entries of given key/object
